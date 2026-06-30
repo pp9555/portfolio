@@ -33,7 +33,7 @@ export default function Preloader() {
             animate={{ opacity: 1 }}
             className="font-display text-2xl tracking-[0.3em] gradient-text"
           >
-            PRANSHU PAl
+            PRANSHU PAL
           </motion.span>
           <div className="w-48 h-[2px] bg-white/10 overflow-hidden rounded-full">
             <motion.div
