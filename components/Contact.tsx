@@ -5,7 +5,7 @@ import { FaGithub, FaLinkedin, FaXTwitter } from 'react-icons/fa6'
 
 const socials = [
   { icon: FaGithub, href: 'https://github.com/pp9555', label: 'GitHub' },
-  { icon: FaLinkedin, href: 'https://linkedin.com/in/pranshu-pal', label: 'LinkedIn' },
+  { icon: FaLinkedin, href: 'https://www.linkedin.com/in/pranshu-pal-9477b82a3', label: 'LinkedIn' },
 ]
 export default function Contact() {
   return (
